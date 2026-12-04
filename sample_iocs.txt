@@ -1,0 +1,7 @@
+# Sample indicators for testing (mix of defanged, malicious, clean, and internal)
+185[.]220[.]101[.]1
+8.8.8.8
+192.168.1.45
+hxxps://login-verify-update[.]xyz/auth
+github.com
+44d88612fea8a8f36de82e1278abb02f
